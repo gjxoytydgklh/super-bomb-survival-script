@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Super Bomb Survival Script](https://img.shields.io/badge/Download%20Super%20Bomb%20Survival%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download Super Bomb Survival Script](https://img.shields.io/badge/Download%20Super%20Bomb%20Survival%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Super Bomb Survival Script** for Roblox — God Mode, Bomb E
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
 
 </div>
 
